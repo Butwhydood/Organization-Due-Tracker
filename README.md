@@ -75,6 +75,8 @@ The application features a main window (`MainFrame`) with a top action bar (**Re
 ### 1. Main Window
 Displays all registered members with their Student ID, Member Type (Regular or Officer), Full Name, Course, Year Level, Position, Dues (Php), Paid (Php), Balance (Php), and Status (`PAID`, `PARTIAL`, or `UNPAID`). Type in the Search box and press Enter or click **Search** to filter by ID, name, course, or type; click **Clear** to show all records.
 
+![Main Window](screenshots/main_window.png)
+
 | Button | What it does |
 | --- | --- |
 | **Add Member** | Opens `MemberDialog` to register a new Regular Member or Officer. |
@@ -87,10 +89,22 @@ Displays all registered members with their Student ID, Member Type (Regular or O
 
 ### 2. Add / Edit Member Dialog
 Select Member Type (Regular or Officer), then enter the Student ID (3–15 letters, digits, or hyphens, e.g., `2024-0001`), full name, course, and year level (1–6). Selecting Officer asks for the position (e.g., Treasurer). When editing an existing member, Member Type and Student ID are locked. Invalid inputs trigger an error dialog without closing the form.
+![add member](screenshots/add_member.png)
 
 ### 3. Record Payment Dialog
 Displays the selected member's name, ID, and remaining balance. Enter the Amount (PHP) and an optional Note (defaults to `"Dues payment"` if left blank). Attempting to pay more than the remaining balance triggers an `OverpaymentException` warning showing the exact remaining balance.
+![record payment](screenshots/record_payment.png)
 
+### 4. Fines Tab
+Displays all issued fines in a table showing Fine ID, Student ID, Reason, Amount Due (PHP), Paid (PHP), Balance (PHP), and Status (`PAID` or `UNPAID`).
+* **Add Fine:** Opens a dialog to issue a new fine linked to an existing Student ID with a unique Fine ID (e.g., `F-001`), violation reason, and positive PHP amount. Throws `MemberNotFoundException` if the student ID does not exist or `DuplicateIdException` if the Fine ID is already used.
+![add fines](screenshots/Fines.png)
+* **Pay Selected Fine:** Opens a payment prompt showing the selected fine's remaining balance and records a partial or full payment, updating the status to `PAID` once settled.
+![fines](screenshots/fines2.png)
+
+### 5. Dues Report Tab
+Displays three real-time treasurer summary cards (**Member Dues**, **Fines**, and **Combined Total**) showing total **Due**, **Collected**, and **Outstanding** amounts in PHP, followed by a breakdown listing every unpaid member and unpaid fine with their exact remaining balances.
+![dues_report](screenshots/dues_report.png)
 Damaged File Handling
 
 If data/members.csv, data/payments.csv, or data/fines.csv contains corrupted rows, the application skips the bad lines, loads all valid data, and shows a warning dialog:
