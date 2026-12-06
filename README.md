@@ -8,9 +8,9 @@ _The video is set to Public or Unlisted and was tested in a private browser wind
 
 | Member Name | Role | Main Parts Written |
 | --- | --- | --- |
-| Karriapan, Mahendren John | Model Developer | [Equipment, Laptop, Projector] |
-| Bagtasos, Mark Joseph R. | Storage and Exceptions Developer & GUI Developer | [FileEquipmentStore, custom exceptions, MainWindow, AddEquipmentDialog] |
-| Tojero, Jessamyn Lorraine S. | Documentation and Quality Lead | [SRS, README, one screen or helper] |
+| Karriapan, Mahendren John | Model Developer | Designed domain hierarchy, polymorphism, reporting, validation, and model unit tests |
+| Bagtasos, Mark Joseph R. | Storage and Exceptions Developer & GUI Developer | FileEquipmentStore, custom exceptions, MainWindow, AddEquipmentDialog |
+| Tojero, Jessamyn Lorraine S. | Documentation and Quality Lead | SRS, README, one screen or helper |
 
 * **Course:** CS 214 - Object-Oriented Programming
 * **Section and school year:** BSCS 2A, AY 2026 - 2027
