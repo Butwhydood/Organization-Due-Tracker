@@ -9,8 +9,7 @@ _The video is set to Public or Unlisted and was tested in a private browser wind
 | Member Name | Role | Main Parts Written |
 | --- | --- | --- |
 | Karriapan, Mahendren John | Model Developer | fines, members, payments, ModelTest, InvalidInputException, OverpaymentException, DuesReport, Fine, Member, Officer, Payable, Payment, RegularMember, Validator |
-| Bagtasos, Mark Joseph R. | Storage and Exceptions Developer & GUI Developer | 
-MemberStore, FileMemberStore, DuplicateIdException, MemberNotFoundException, StorageTest, Main, MainFrame, MembersPanel, MemberDialog, PaymentDialog, FinesPanel, ReportPanel |
+| Bagtasos, Mark Joseph R. | Storage and Exceptions Developer & GUI Developer | MemberStore, FileMemberStore, DuplicateIdException, MemberNotFoundException, StorageTest, Main, MainFrame, MembersPanel, MemberDialog, PaymentDialog, FinesPanel, ReportPanel |
 | Tojero, Jessamyn Lorraine S. | Documentation and Quality Lead | SRS, README, one screen or helper |
 
 * **Course:** CS 214 - Object-Oriented Programming
