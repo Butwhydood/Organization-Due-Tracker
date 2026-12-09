@@ -1,6 +1,7 @@
 # Student Organization Dues Tracker
 
 **Demo and walkthrough video:** [Watch on YouTube](https://youtu.be/7eqBcgxYCzE)
+**GitHub Repository:** [Organization-Due-Tracker](https://github.com/Butwhydood/Organization-Due-Tracker)
 
 _The video is set to Public or Unlisted and was tested in a private browser window._
 
