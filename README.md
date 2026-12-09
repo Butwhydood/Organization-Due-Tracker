@@ -135,8 +135,6 @@ Organization-Due-Tracker/
 
         │   └── payments.csv
 
-        ├── out/                              # Compiled .class output directory
-
         ├── src/
 
         │   ├── Main.java                     # Application entry point (launches MainFrame on EDT)
@@ -192,8 +190,6 @@ Organization-Due-Tracker/
         │       ├── FinesPanel.java           # Fines table and dialogs for adding/paying fines
 
         │       └── ReportPanel.java          # Treasurer summary cards and unpaid balances report
-
-        ├── MODEL_HANDOFF.md                  # Model layer handoff notes
 
         ├── SRS.md / SRS.pdf                  # Software Requirements Specification
 
